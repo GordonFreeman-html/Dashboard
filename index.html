@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="RGB.js" defer> </script>
+    <script src="Notes.js" defer></script>
+    <script src="Clock.js" defer></script>
+    <link rel="stylesheet" href="style.css" /> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+
+<body class="bg-gray-200">
+    <div class="mx-auto bg-blue-200 rounded-md m-10 w-100">
+    <h1 class="text-center text-4xl font-bold text-gray-600">Personal Dashboard</h1>
+    <h2 class=" text-center text-2xl font-medium text-gray-500">Victor Jones</h2>
+</div>
+
+<div class="mx-auto bg-gray-100 w-200 rounded-xl">
+<div class="content-center text-center">
+    <h3 class="text-3xl font-bold text-gray-500">Colour Picker</h3>
+    Width: <input class="bg-gray-500 rounded-md font-bold" id="wIn" type="number" value="400" min="50" max="400" step="10" />
+    Height: <input class="bg-gray-500 rounded-md font-bold" id="hIn" type="number" value="200" min="50" max="200" step="10" />
+    <br>
+
+    red: 
+    <input class="bg-red-500 rounded-md font-bold" id="redIn" type="number" value="255" min="0" max="255" step="5" /> 
+    green:
+    <input class="bg-green-500 rounded-md font-bold" id="greenIn" type="number" value="255" min="0" max="255" step="5"/> 
+    blue:
+    <input class="bg-blue-500 rounded-md font-bold" id="blueIn" type="number" value="0" min="0" max="255" step="5"/>
+    <br>
+    
+</div>
+
+<div id="display" class="border-3 border-solid border-gray-400 rounded-xl mx-auto">
+</div>
+
+ <p class="rgb-code font-bold font-sans text-center" id="rgbStrOut" >rgb(255, 255, 0)</p>
+<br>
+ <hr/>
+<br>
+<div class="mx-auto text-center">
+    <h5  class="text-5xl font-bold" id="note-out">Your note will appear here!</h5>
+</div>
+ <div class="mx-auto text-center">
+    <br>
+<p class="text-3xl font-bold text-gray-500">Notes:</p>
+
+ <input class="bg-gray-500 rounded-md font-bold" id="noteIn" type="text"/>
+    <button class="bg-gray-500 rounded-md font-bold text-white h-7 w-25 hover:bg-gray-800" id="noteBtn">Submit Note</button>
+    <br>
+    <br>
+    <button class="bg-gray-500 rounded-md font-bold text-white h-7 w-15 hover:bg-gray-800" id="clearBtn">Clear</button>
+ </div>
+ 
+<br>
+
+ <hr/>
+
+<br>
+ <div class="mx-auto text-center">
+    <h6 class="text-5xl font-bold text-gray-500">Clock</h6>
+    <div class="text-8xl font-bold" id="clock">00:00:00</div>
+</div>
+
+
+
+
+ </div>
+</div>
+</body>
+
+</html>

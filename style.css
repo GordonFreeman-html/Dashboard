@@ -1,0 +1,12 @@
+
+  input {
+    width: 60px;
+    color: white;
+    text-align: center;
+  }
+  #display {
+    width: 400px;
+    height: 200px;
+    background: rgb(255, 255, 0);
+  }
+  
